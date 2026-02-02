@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube-like Layout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    
+    
+    
+    <header class="topbar">
+      <!-- Left side on the header -->
+        <div class="left">
+          <svg id="menuBtn" class="menu" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M4 6H20M4 12H20M4 18H20" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+          <svg  viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" fill="none"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><path fill="red" d="M14.712 4.633a1.754 1.754 0 00-1.234-1.234C12.382 3.11 8 3.11 8 3.11s-4.382 0-5.478.289c-.6.161-1.072.634-1.234 1.234C1 5.728 1 8 1 8s0 2.283.288 3.367c.162.6.635 1.073 1.234 1.234C3.618 12.89 8 12.89 8 12.89s4.382 0 5.478-.289a1.754 1.754 0 001.234-1.234C15 10.272 15 8 15 8s0-2.272-.288-3.367z"></path><path fill="#ffffff" d="M6.593 10.11l3.644-2.098-3.644-2.11v4.208z"></path></g></svg>
+          <span>YouTube</span>
+        </div>
+        
+        <!-- middle side on the header -->
+        <div class="middle">
+          
+                  <div class="input">
+                    <input type="text" placeholder="Search">
+                    <button class="submit">
+                      <svg viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" fill="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <title>search</title> <desc>Created with Sketch Beta.</desc> <defs> </defs> <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" sketch:type="MSPage"> <g id="Icon-Set" sketch:type="MSLayerGroup" transform="translate(-256.000000, -1139.000000)" fill="#ffffff"> <path d="M269.46,1163.45 C263.17,1163.45 258.071,1158.44 258.071,1152.25 C258.071,1146.06 263.17,1141.04 269.46,1141.04 C275.75,1141.04 280.85,1146.06 280.85,1152.25 C280.85,1158.44 275.75,1163.45 269.46,1163.45 L269.46,1163.45 Z M287.688,1169.25 L279.429,1161.12 C281.591,1158.77 282.92,1155.67 282.92,1152.25 C282.92,1144.93 276.894,1139 269.46,1139 C262.026,1139 256,1144.93 256,1152.25 C256,1159.56 262.026,1165.49 269.46,1165.49 C272.672,1165.49 275.618,1164.38 277.932,1162.53 L286.224,1170.69 C286.629,1171.09 287.284,1171.09 287.688,1170.69 C288.093,1170.3 288.093,1169.65 287.688,1169.25 L287.688,1169.25 Z" id="search" sketch:type="MSShapeGroup"> </path> </g> </g> </g></svg>
+                    </button>
+                  </div>
+        </div>
+
+        <!-- Right side on the header -->
+    <div class="right">
+      <button class="create">+ Create</button>
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M9.00195 17H5.60636C4.34793 17 3.71872 17 3.58633 16.9023C3.4376 16.7925 3.40126 16.7277 3.38515 16.5436C3.37082 16.3797 3.75646 15.7486 4.52776 14.4866C5.32411 13.1835 6.00031 11.2862 6.00031 8.6C6.00031 7.11479 6.63245 5.69041 7.75766 4.6402C8.88288 3.59 10.409 3 12.0003 3C13.5916 3 15.1177 3.59 16.2429 4.6402C17.3682 5.69041 18.0003 7.11479 18.0003 8.6C18.0003 11.2862 18.6765 13.1835 19.4729 14.4866C20.2441 15.7486 20.6298 16.3797 20.6155 16.5436C20.5994 16.7277 20.563 16.7925 20.4143 16.9023C20.2819 17 19.6527 17 18.3943 17H15.0003M9.00195 17L9.00031 18C9.00031 19.6569 10.3435 21 12.0003 21C13.6572 21 15.0003 19.6569 15.0003 18V17M9.00195 17H15.0003" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg>
+      <img src="assets/images/steam pfp.jpg" alt="">
+    </div>
+    
+    
+    
+    </header>
+
+
+
+    <main class="main">
+      <aside class="sidebar" id="sidebar">
+         <div class="side-menu">
+        <div class="shortcuts">
+            <ul class="first-ul">
+                <li style="    background-color: #272727;">
+                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2zM568 868H456V664h112v204zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7 23.1 23.1L882 542.3h-96.1z"></path></svg>
+                    <span>Home</span>
+                </li>
+                <li>
+                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2zM568 868H456V664h112v204zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7 23.1 23.1L882 542.3h-96.1z"></path></svg>
+                    <span>Shorts</span>
+                </li>
+                <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                    <span>Subscriptions</span>
+                </li>
+            </ul>
+            
+            <hr class="first-hr">
+            
+            <div class="you">
+              <h1>You <span>></span></h1>
+            </div>
+
+              <ul>
+                  <li >
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2zM568 868H456V664h112v204zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7 23.1 23.1L882 542.3h-96.1z"></path></svg>
+                      <span>History</span>
+                  </li>
+                  <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 24 24"><path d="M 15.886719 1 C 14.974131 1 14.077693 1.2286385 13.287109 1.65625 L 5.5664062 5.7207031 L 5.5664062 5.71875 C 3.7637541 6.6652034 2.6367187 8.5322799 2.6367188 10.566406 C 2.6367188 11.911504 3.2225585 13.082394 4.046875 14.046875 C 3.2161002 15.0216 2.6367187 16.195885 2.6367188 17.521484 C 2.6367188 20.532674 5.1018215 23 8.1132812 23 C 9.0303925 23 9.9287625 22.773103 10.716797 22.341797 L 18.292969 18.353516 L 18.259766 18.369141 C 20.151702 17.459981 21.363281 15.531898 21.363281 13.433594 C 21.363281 12.088496 20.777441 10.917606 19.953125 9.953125 C 20.783897 8.9783946 21.363281 7.8041153 21.363281 6.4785156 C 21.363281 3.4673258 18.898179 1 15.886719 1 z M 15.886719 3 C 17.813259 3 19.363281 4.5517054 19.363281 6.4785156 C 19.363281 7.5499776 18.888956 8.5222239 18.080078 9.1777344 L 17.121094 9.9550781 L 18.080078 10.732422 C 18.871608 11.373406 19.363281 12.344494 19.363281 13.433594 C 19.363281 14.75529 18.584642 15.993566 17.392578 16.566406 L 17.376953 16.574219 L 9.7636719 20.583984 L 9.7578125 20.587891 C 9.2778524 20.850605 8.6961702 21 8.1132812 21 C 6.1867412 21 4.6367188 19.448295 4.6367188 17.521484 C 4.6367188 16.450022 5.1110438 15.477776 5.9199219 14.822266 L 6.8789062 14.044922 L 5.9199219 13.267578 C 5.1283915 12.626594 4.6367188 11.655506 4.6367188 10.566406 C 4.6367188 9.266533 5.3427459 8.095781 6.4960938 7.4902344 L 6.4980469 7.4902344 L 14.232422 3.4179688 L 14.238281 3.4140625 C 14.729251 3.1482632 15.309951 3 15.886719 3 z M 10 9 L 10 15 L 15 12 L 10 9 z"></path></svg>
+                      <span>Playlists</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Your videos</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Watch later</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Liked videos</span>
+                  </li>
+                <hr>
+              </ul>
+            <div class="you">
+              <h1>Subscriptions <span>></span></h1>
+            </div>
+
+              <ul>
+                  <li >
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2zM568 868H456V664h112v204zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7 23.1 23.1L882 542.3h-96.1z"></path></svg>
+                      <span>History</span>
+                  </li>
+                  <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 24 24"><path d="M 15.886719 1 C 14.974131 1 14.077693 1.2286385 13.287109 1.65625 L 5.5664062 5.7207031 L 5.5664062 5.71875 C 3.7637541 6.6652034 2.6367187 8.5322799 2.6367188 10.566406 C 2.6367188 11.911504 3.2225585 13.082394 4.046875 14.046875 C 3.2161002 15.0216 2.6367187 16.195885 2.6367188 17.521484 C 2.6367188 20.532674 5.1018215 23 8.1132812 23 C 9.0303925 23 9.9287625 22.773103 10.716797 22.341797 L 18.292969 18.353516 L 18.259766 18.369141 C 20.151702 17.459981 21.363281 15.531898 21.363281 13.433594 C 21.363281 12.088496 20.777441 10.917606 19.953125 9.953125 C 20.783897 8.9783946 21.363281 7.8041153 21.363281 6.4785156 C 21.363281 3.4673258 18.898179 1 15.886719 1 z M 15.886719 3 C 17.813259 3 19.363281 4.5517054 19.363281 6.4785156 C 19.363281 7.5499776 18.888956 8.5222239 18.080078 9.1777344 L 17.121094 9.9550781 L 18.080078 10.732422 C 18.871608 11.373406 19.363281 12.344494 19.363281 13.433594 C 19.363281 14.75529 18.584642 15.993566 17.392578 16.566406 L 17.376953 16.574219 L 9.7636719 20.583984 L 9.7578125 20.587891 C 9.2778524 20.850605 8.6961702 21 8.1132812 21 C 6.1867412 21 4.6367188 19.448295 4.6367188 17.521484 C 4.6367188 16.450022 5.1110438 15.477776 5.9199219 14.822266 L 6.8789062 14.044922 L 5.9199219 13.267578 C 5.1283915 12.626594 4.6367188 11.655506 4.6367188 10.566406 C 4.6367188 9.266533 5.3427459 8.095781 6.4960938 7.4902344 L 6.4980469 7.4902344 L 14.232422 3.4179688 L 14.238281 3.4140625 C 14.729251 3.1482632 15.309951 3 15.886719 3 z M 10 9 L 10 15 L 15 12 L 10 9 z"></path></svg>
+                      <span>Playlists</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Your videos</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Watch later</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Liked videos</span>
+                  </li>
+                <hr>
+              </ul>
+            <div class="you">
+              <h1>Explore <span>></span></h1>
+            </div>
+
+              <ul>
+                  <li >
+                      <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M946.5 505L560.1 118.8l-25.9-25.9a31.5 31.5 0 0 0-44.4 0L77.5 505a63.9 63.9 0 0 0-18.8 46c.4 35.2 29.7 63.3 64.9 63.3h42.5V940h691.8V614.3h43.4c17.1 0 33.2-6.7 45.3-18.8a63.6 63.6 0 0 0 18.7-45.3c0-17-6.7-33.1-18.8-45.2zM568 868H456V664h112v204zm217.9-325.7V868H632V640c0-22.1-17.9-40-40-40H432c-22.1 0-40 17.9-40 40v228H238.1V542.3h-96l370-369.7 23.1 23.1L882 542.3h-96.1z"></path></svg>
+                      <span>History</span>
+                  </li>
+                  <li>
+                    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 24 24"><path d="M 15.886719 1 C 14.974131 1 14.077693 1.2286385 13.287109 1.65625 L 5.5664062 5.7207031 L 5.5664062 5.71875 C 3.7637541 6.6652034 2.6367187 8.5322799 2.6367188 10.566406 C 2.6367188 11.911504 3.2225585 13.082394 4.046875 14.046875 C 3.2161002 15.0216 2.6367187 16.195885 2.6367188 17.521484 C 2.6367188 20.532674 5.1018215 23 8.1132812 23 C 9.0303925 23 9.9287625 22.773103 10.716797 22.341797 L 18.292969 18.353516 L 18.259766 18.369141 C 20.151702 17.459981 21.363281 15.531898 21.363281 13.433594 C 21.363281 12.088496 20.777441 10.917606 19.953125 9.953125 C 20.783897 8.9783946 21.363281 7.8041153 21.363281 6.4785156 C 21.363281 3.4673258 18.898179 1 15.886719 1 z M 15.886719 3 C 17.813259 3 19.363281 4.5517054 19.363281 6.4785156 C 19.363281 7.5499776 18.888956 8.5222239 18.080078 9.1777344 L 17.121094 9.9550781 L 18.080078 10.732422 C 18.871608 11.373406 19.363281 12.344494 19.363281 13.433594 C 19.363281 14.75529 18.584642 15.993566 17.392578 16.566406 L 17.376953 16.574219 L 9.7636719 20.583984 L 9.7578125 20.587891 C 9.2778524 20.850605 8.6961702 21 8.1132812 21 C 6.1867412 21 4.6367188 19.448295 4.6367188 17.521484 C 4.6367188 16.450022 5.1110438 15.477776 5.9199219 14.822266 L 6.8789062 14.044922 L 5.9199219 13.267578 C 5.1283915 12.626594 4.6367188 11.655506 4.6367188 10.566406 C 4.6367188 9.266533 5.3427459 8.095781 6.4960938 7.4902344 L 6.4980469 7.4902344 L 14.232422 3.4179688 L 14.238281 3.4140625 C 14.729251 3.1482632 15.309951 3 15.886719 3 z M 10 9 L 10 15 L 15 12 L 10 9 z"></path></svg>
+                      <span>Playlists</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Your videos</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Watch later</span>
+                  </li>
+                  <li>
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" height="24" width="24" viewBox="0 0 24 24"><path d="M21 6h-7.59l-2-2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm0 12H3V6h5.17l2 2H21v10zm-7-5.5l5 3V9l-5 3.5z"/></svg>
+                      <span>Liked videos</span>
+                  </li>
+                <hr>
+              </ul>
+            <div class="you">
+              <h1>Explore <span>></span></h1>
+            </div>
+
+            
+            <div class="you">
+              <h1>Explore <span>></span></h1>
+            </div>
+
+              
+          </div>
+    </div>
+      </aside>
+      
+      
+      
+    <section class="videos-area">
+          <div class="scroll-container">
+                    <button id="scrollLeft" class="scroll-button left">←</button>
+                    <div class="scroll-content">
+                      <div class="item"><p>Viral</p></div>
+                        <div class="item"><p>Cars</p></div>
+                        <div class="item"><p>Motorcycles</p></div>
+                        <div class="item"><p>Gaming</p></div>
+                        <div class="item"><p>Faith Talks</p></div>
+                        <div class="item"><p>Random Skits</p></div>
+                        <div class="item"><p>Tech</p></div>
+                        <div class="item"><p>Gaming</p></div>
+                        <div class="item"><p>Motorcycles</p></div>
+                        <div class="item"><p>Gaming</p></div>
+                        <div class="item"><p>Faith Talks</p></div>
+                        <div class="item"><p>Faith Talks</p></div>
+                        <div class="item"><p>Random Skits</p></div>
+                        <div class="item"><p>Tech</p></div>
+                        <div class="item"><p>Meme Reviews</p></div>
+                        <div class="item"><p>Street Food</p></div>
+                        <div class="item"><p>Gym Motivation</p></div>
+                    </div>
+                    <button id="scrollRight" class="scroll-button right">→</button>
+          </div> 
+          <div class="video-container">
+
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/minecrft.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Beating minecraft without killing any mobs</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">1.3M views | 4 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/Elden ring.jpg" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Elden Ring hates me</li>
+                    <li style="color: rgb(168, 168, 168);">Dodge</li>
+                    <li style="color: rgb(168, 168, 168);">838K views | 8 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/deadpool-2016.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Fool story of Deadpool</li>
+                    <li style="color: rgb(168, 168, 168);">Recap</li>
+                    <li style="color: rgb(168, 168, 168);">7M views | 1 year ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/thumbnail 1.png" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Can a 1,000hp BMW M3 beat a Ferrari SF90?</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">2.1M views | 2 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/minecrft.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Beating minecraft without killing any mobs</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">1.3M views | 4 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/Elden ring.jpg" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Elden Ring hates me</li>
+                    <li style="color: rgb(168, 168, 168);">Dodge</li>
+                    <li style="color: rgb(168, 168, 168);">838K views | 8 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/deadpool-2016.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Fool story of Deadpool</li>
+                    <li style="color: rgb(168, 168, 168);">Recap</li>
+                    <li style="color: rgb(168, 168, 168);">7M views | 1 year ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/thumbnail 1.png" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Can a 1,000hp BMW M3 beat a Ferrari SF90?</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">2.1M views | 2 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/minecrft.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Beating minecraft without killing any mobs</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">1.3M views | 4 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/Elden ring.jpg" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Elden Ring hates me</li>
+                    <li style="color: rgb(168, 168, 168);">Dodge</li>
+                    <li style="color: rgb(168, 168, 168);">838K views | 8 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/deadpool-2016.webp" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Fool story of Deadpool</li>
+                    <li style="color: rgb(168, 168, 168);">Recap</li>
+                    <li style="color: rgb(168, 168, 168);">7M views | 1 year ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+            <div class="box">    
+              <div class="img-box">
+                <a href="video.html">   
+                  <img src="assets/images/thumbnail 1.png" alt="">
+                </a>
+              </div>
+
+              <div class="info-box">
+                <div class="chanell-pfp">
+                  <img src="assets/images/steam pfp.jpg" alt="">
+                </div>
+
+                <div class="video-info">
+                  <ul class="video-info">
+                    <li class="name">Can a 1,000hp BMW M3 beat a Ferrari SF90?</li>
+                    <li style="color: rgb(168, 168, 168);">Carwow</li>
+                    <li style="color: rgb(168, 168, 168);">2.1M views | 2 months ago</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+           
+
+
+          </div>       
+    </section>
+    </main>
+
+
+
+
+
+
+    <script src="script.js"></script>
+  </div>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,617 @@
+/* ---------- FIXED CSS (drop-in replacement) ---------- */
+
+/* Reset default margins/padding */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* App takes full height */
+html,
+body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #0f0f0f;
+  color: #fff;
+}
+
+/* Top bar (header) */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  color: white;
+  font-size: 2em;
+  width: 100%;
+  min-width: 0;     /* allow children to shrink */
+  height: auto;     /* let content define height (more robust than % heights) */
+  position: sticky;
+  top: 0;
+  z-index: 100;     /* ensure it stays above content */
+  background-color: #0f0f0f;  /* match app background so content doesn't show through */
+  flex-shrink: 0;   /* don't compress when main content is larger */
+}
+
+/* Left area */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;  /* don't grow, don't force others to shrink */
+  min-width: 0;
+  font-size: 20px;
+  font-weight: bold;
+  height: fit-content;
+}
+
+.left .menu {
+  margin-right: 8px;
+}
+
+.left svg {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+/* make any small left image circular */
+.left img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px; /* circular vibe (50px) */
+  object-fit: cover;
+  flex: 0 0 auto;
+}
+
+/* Middle becomes the flexible area that can shrink */
+.middle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 auto;     /* grow & shrink */
+  min-width: 0;       /* CRITICAL so children can shrink */
+}
+
+/* Input row */
+.input {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  max-width: 800px;   /* cap how big the search can get */
+  gap: 0;
+  min-width: 0;       /* allow shrink */
+}
+
+/* responsive search input: no fixed px width */
+.middle input[type="text"] {
+  flex: 1 1 auto;     /* grow & shrink */
+  min-width: 0;       /* CRITICAL */
+  max-width: 600px;   /* intended max on large screens */
+  width: 100%;
+  height: 40px;
+  border: 1px solid #303030;
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  padding: 0 15px;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+}
+
+.middle input[type="text"]:focus {
+  border: 1px solid rgb(130, 130, 255);
+}
+
+/* submit button: fixed width so it won't force overflow */
+.input .submit {
+  flex: 0 0 50px;     /* fixed width */
+  height: 40px;
+  background-color: #272727;
+  border: none;
+  border-top-right-radius: 50px;  /* pill/circular corners */
+  border-bottom-right-radius: 50px;
+  cursor: pointer;
+  border: 1px solid #303030;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ensure svg inside button doesn't force overflow */
+.input .submit svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+/* Scroll row (category pills) */
+.scroll-container {
+  display: flex;
+  align-items: center;
+  width: 95%;
+  max-width: 100%;
+  margin: 12px 0;
+  margin-left: 40px;
+  gap: 8px;
+  min-width: 0;       /* allow shrink */
+}
+
+.scroll-container .right {
+  height: 40px;
+}
+
+/* scroll content horizontally scrollable without forcing parent's width */
+.scroll-content {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  width: 100%;
+  min-width: 0;       /* CRITICAL */
+  gap: 12px;
+    scroll-behavior: smooth; /* optional backup */
+
+}
+
+/* hide webkit scrollbar */
+.scroll-content::-webkit-scrollbar {
+  display: none;
+}
+
+/* each pill */
+.item {
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 8px 14px;
+  height: 34px;
+  background-color: #272727;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  white-space: nowrap;   /* keep label on single line */
+  flex: 0 0 auto;        /* won't grow; won't force parent to expand */
+}
+
+/* scroll buttons */
+.scroll-button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;   /* circular (50px) */
+  border: none;
+  background-color: #272727;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  z-index: 1;
+  flex: 0 0 auto;
+}
+
+.middle .right {
+  height: 40px;
+}
+
+/* Right area */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  min-width: 0;
+  height: fit-content;
+}
+
+.right .create {
+  width: 100px;
+  border-radius: 50px;   /* pill/circular corners */
+  background-color: #272727;
+  color: white;
+  border: none;
+  height: 35px;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* profile image; circular with 50px radius */
+.right img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+  object-fit: cover;
+}
+
+/* right svg icon sizing */
+.right svg {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+}
+
+/* Main bottom section */
+.main {
+  display: flex;
+  width: 100%;
+  flex: 1 1 auto;     /* take remaining space and allow scrolling */
+  min-height: 0;      /* CRITICAL: allows flex child to actually shrink and scroll */
+  overflow-y: auto;   /* allow vertical scroll if content exceeds height */
+}
+
+/* Sidebar left 15% */
+.sidebar {
+  width: 15%;
+  min-width: 240px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hide {
+  display: none;
+}
+
+.side-menu {
+    min-width: 100px;
+    height: 100vh;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 0 25px;
+    margin-top: 80px;
+    margin-right: 30px;
+    overflow-y: scroll;
+    z-index: 2000;
+}
+
+.side-menu::-webkit-scrollbar {
+  display: none;
+}
+
+ul {
+    list-style: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 190px;
+}
+
+nav svg {
+    cursor: pointer;
+}
+
+.side-menu li {
+    display: flex;
+    flex-direction: row; 
+    gap: 10px; 
+    align-items: center;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 10px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.side-menu li:hover {
+    background-color: #272727;
+}
+.side-menu svg {
+    width: 23px;
+    height: 23px;
+}
+
+
+
+.first-hr {
+    margin: 30px 0;
+    border: none;
+    height: 1px;
+    background-color: gray;
+    width: 100%;
+}
+
+
+
+
+.you h1 {
+    display: flex;
+    flex-direction: row; 
+    gap: 10px; 
+    align-items: center;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+    align-items: center;
+    cursor: pointer;
+    gap: 13px;
+    background-color: transparent;
+    color: white;
+}
+
+.you h1 span {
+    font-size: 15px;
+}
+
+.you h1:hover {
+    background: #272727;
+}
+
+
+
+
+hr {
+    margin: 30px 0;
+    border: none;
+    height: 1px;
+    background-color: gray;
+    width: 100%;
+}
+
+
+
+/* Videos / content area 85% */
+.videos-area {
+  flex: 1 1 auto;
+  color: white;
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+  flex-direction: column;
+}
+
+/* Small responsive tweaks */
+@media (max-width: 900px) {
+  .topbar {
+    font-size: 
+    1.2em; padding: 8px; 
+  }
+  .left span { 
+    display: none;
+   } /* optional: hide brand text on small screens */
+ 
+   .scroll-container {
+    margin-left: 10px;
+   }
+     .side-menu li span{
+    display: none;
+  }
+
+  .side-menu li {
+    width: fit-content;
+  }
+
+  hr {
+    display: none;
+  }
+
+  .side-menu h1 {
+    display: none;
+  }
+
+  .side-menu ul {
+    display: none;
+  }
+
+  .side-menu .first-ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+  }
+
+  .sidebar {
+    min-width: 100px;
+  }
+  
+  .side-menu .first-ul li{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .side-menu .first-ul li span{
+    display: flex;  
+    font-size: 10px;
+  }
+
+  }
+
+  #sidebar { display: flex; }
+
+/* toggled by JS */
+#sidebar.hidden { display: none; }
+
+@media (max-width: 640px) {
+  .topbar { gap: 8px; align-items: flex-start; flex-direction: row; }
+  .middle { width: 100%; }
+  .middle input[type="text"] { max-width: none; }
+  .left, .right { gap: 8px; }
+  /* .sidebar {
+     display: none; 
+    } hide sidebar on very small screens */
+
+  header .right svg, header .right button{
+    display: none;
+  }
+
+}
+
+
+
+
+
+
+.video-container {
+  width: 100%;
+  padding: 20px 0;     /* small horizontal padding so cards don't touch edges */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; /* keep row centered when items don't fill full width */
+  box-sizing: border-box;
+  min-width: 0;           /* allow shrink inside parent flex */
+  overflow-y: scroll;
+}
+
+.video-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* each video card: allow shrink & grow a little, but keep 3-per-row target */
+.box {
+  box-sizing: border-box;
+  position: relative;
+  color: white;
+  cursor: pointer;
+
+  /* target 3 per row but be shrinkable (0 1 ... instead of 0 0 ...) */
+  flex: 0 1 calc(33.333% - 20px);
+  /* max-width: calc(33.333% - 20px); */
+
+  /* keep layout sane on very narrow content */
+  min-width: 200px;
+}
+
+/* thumbnail area keeps aspect ratio */
+.img-box {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* image fills the thumbnail */
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.info-box {
+  position: relative;   /* THIS is the key */
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  z-index: 2; /* the content layer */
+}
+
+/* Make sure the CONTENT inside sits above */
+.info-box > * {
+  position: relative;
+  z-index: 3;
+}
+
+.img-box img:hover  .info-box::after {
+  background-color: #2e2018;
+  height: 130%;
+}
+
+.info-box::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 85%;
+  z-index: 1; /* behind the content */
+  border-bottom-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  transition: all 0.1s ease-in;
+}
+
+
+.info-box:hover::after {
+  background-color: #2e2018;
+  height: 130%;
+}
+
+
+
+/* channel pfp */
+.chanell-pfp img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* text block */
+.video-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  list-style: none;
+  font-size: 15px;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  }
+
+.name {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal; 
+}
+
+/* small meta text */
+.video-info li:not(.name) {
+  color: rgb(168,168,168);
+  font-size: 0.95rem;
+}
+
+
+@media (max-width: 1000px) {
+  .box {
+    flex: 0 1 calc(50% - 20px);   /* 2 per row */
+    max-width: calc(50% - 20px);
+  }
+}
+
+
+/* 1-per-row full width on very small screens */
+@media (max-width: 420px) {
+  .video-container {
+    /* optional: keep padding but stop centering gaps */
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 12px 10px;
+  }
+
+  .box {
+    flex: 0 1 100%;    /* make each card full width */
+    max-width: 100%;
+    min-width: 0;      /* allow it to actually shrink to container width */
+  }
+
+  .img-box {
+    aspect-ratio: 16 / 9; /* keeps thumbnail ratio */
+  }
+}
