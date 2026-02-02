@@ -11,4 +11,6 @@ A responsive YouTube-style landing page built with plain HTML, CSS, and JavaScri
 HTML, CSS, JavaScript
 
 ## Run locally
-Open `index.html` in your browser.
+Open `index.html` in your browser, or view the live DEMO here: 
+https://chidra20.github.io/YouTube-UI-clone/
+
